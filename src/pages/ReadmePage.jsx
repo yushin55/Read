@@ -137,9 +137,9 @@ const ReadmePage = ({ onStart }) => {
             </h1>
             
             <p style={styles.bannerSubtitle}>
-              막연한 기대로만 100개 이상의 강의를 듣고,
+              학교에서 배우는 수업만으로 만족하고 계시나요?
               <br />
-              현실은 전혀 다르다는 걸 깨닫지 마세요.
+              하지만 현실은 전혀 다르다는 걸
               <br />
               <strong>실제 직무를 웹툰과 과제로 체험하세요.</strong>
             </p>

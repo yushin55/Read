@@ -1,4 +1,5 @@
 ﻿import React, { useState, Fragment } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import EpisodesPage from './pages/EpisodesPage';
 import HomePage from './pages/HomePage';
 import ReadmePage from './pages/ReadmePage';
@@ -5715,6 +5716,7 @@ export default function App() {
         </main>
         {view.page !== 'readme' && <Footer />}
       </div>
+      <Analytics />
     </>
   );
 }
