@@ -76,7 +76,7 @@ const ReadmePage = ({ onStart }) => {
               ✕
             </button>
             <iframe 
-              src="https://forms.gle/C9Letwp3sttWK4CU6"
+              src="https://docs.google.com/forms/d/e/1FAIpQLSfJLx7bEHRG9Ry4QlDbgIgebfDeWBXIoKN25msP-1p_ahA9Aw/viewform?usp=header"
               width="100%"
               height="100%"
               frameBorder="0"
